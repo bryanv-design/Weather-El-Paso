@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima de la Oficina - El Paso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>Monitoreo del Clima</h1>
+            <p class="address">📍 4171 N Mesa Building D Ste 500, El Paso, TX 79902</p>
+        </header>
+
+        <div class="cards-container">
+            <!-- AYER -->
+            <div class="weather-card dynamic-past">
+                <h2>Ayer</h2>
+                <p class="date-label">9 de Julio</p>
+                <div class="temp-display">101<span class="unit">°F</span></div>
+                <p class="condition-desc">🌧️ Tormentas por la tarde</p>
+            </div>
+
+            <!-- HOY -->
+            <div class="weather-card current">
+                <h2>Hoy</h2>
+                <p class="date-label">10 de Julio</p>
+                <div class="temp-display" id="today-temp">--<span class="unit">°F</span></div>
+                <p class="condition-desc" id="today-desc">Cargando...</p>
+                <div class="sub-info">Min: <span id="today-min">--</span>°F | Hum: <span id="today-hum">--</span>%</div>
+            </div>
+
+            <!-- MAÑANA -->
+            <div class="weather-card forecast">
+                <h2>Mañana</h2>
+                <p class="date-label">11 de Julio</p>
+                <div class="temp-display" id="tomorrow-temp">--<span class="unit">°F</span></div>
+                <p class="condition-desc" id="tomorrow-desc">Cargando...</p>
+                <div class="sub-info">Mín: <span id="tomorrow-min">--</span>°F</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

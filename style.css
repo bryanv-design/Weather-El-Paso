@@ -1,0 +1,87 @@
+body {
+    background: #0f172a;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    color: #f8fafc;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.dashboard {
+    max-width: 1000px;
+    width: 100%;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 5px;
+    font-size: 2.2rem;
+}
+
+.address {
+    color: #94a3b8;
+    margin-bottom: 40px;
+    font-style: italic;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.weather-card {
+    background: #1e293b;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+    border: 1px solid #334155;
+    transition: transform 0.2s;
+}
+
+.weather-card:hover {
+    transform: translateY(-5px);
+}
+
+.weather-card h2 {
+    margin: 0 0 5px 0;
+    font-size: 1.6rem;
+}
+
+.date-label {
+    color: #64748b;
+    margin: 0 0 20px 0;
+    font-size: 0.9rem;
+}
+
+.temp-display {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #f59e0b;
+    margin-bottom: 10px;
+}
+
+.unit {
+    font-size: 1.8rem;
+    font-weight: normal;
+}
+
+.condition-desc {
+    font-size: 1.1rem;
+    text-transform: capitalize;
+    margin-bottom: 15px;
+}
+
+.sub-info {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    border-top: 1px solid #334155;
+    padding-top: 12px;
+}
+
+/* Resaltado especial para el día en curso */
+.weather-card.current {
+    border-color: #3b82f6;
+    background: #1e3a8a4d;
+}
